@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-12T11:34:07 IST" name="Surefire suite" finished-at="2026-02-12T11:34:53 IST" duration-ms="46645">
+    <groups>
+    </groups>
+    <test started-at="2026-02-12T11:34:07 IST" name="Surefire test" finished-at="2026-02-12T11:34:53 IST" duration-ms="46645">
+      <class name="com.qa.testcases.GoogleSearchTest">
+        <test-method signature="searchBirds()[pri:0, instance:com.qa.testcases.GoogleSearchTest@8317c52]" started-at="2026-02-12T11:34:07 IST" name="searchBirds" finished-at="2026-02-12T11:34:53 IST" duration-ms="46550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchBirds -->
+      </class> <!-- com.qa.testcases.GoogleSearchTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
